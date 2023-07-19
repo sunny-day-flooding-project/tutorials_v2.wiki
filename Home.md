@@ -9,3 +9,14 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Pressure Logger
 1. [Pressure Logger Construction](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction) 
+2. [Pressure Logger Precautions]
+3. [Pressure Logger Setup]
+4. [Pressure Logger Calibration]
+
+## Communications Gateway 
+3. [Communications Gateway Construction] 
+4. [Communications Gateway Setup]
+5. [Cloud Setup]
+
+## Deployment
+[SuDS V2 Deployment] 
