@@ -2,7 +2,7 @@
 
 1. [Tutorial Overview](https://github.com/sunny-day-flooding-project/tutorials/wiki/1.-Pressure-Logger-Construction#tutorial-overview) 
 2. [Hardware and Equipment](https://github.com/sunny-day-flooding-project/tutorials/wiki/1.-Pressure-Logger-Construction#hardware--equipment)
-3. [PVC Housing](https://github.com/sunny-day-flooding-project/tutorials/wiki/1.-Pressure-Logger-Construction#pvc-housing)
+3. [PVC Housing](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction#pvc-housing) 
 4. [Building Electronics Carrier]
 5. [Electronics Carrier] 
 6. [Final Pressure Logger Assembly] 
