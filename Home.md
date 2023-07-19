@@ -14,9 +14,12 @@ The tutorials below are organized by type and in the recommended order of comple
 4. [Pressure Logger Calibration]
 
 ## Communications Gateway 
-3. [Communications Gateway Construction] 
-4. [Communications Gateway Setup]
-5. [Cloud Setup]
+5. [Communications Gateway Construction] 
+6. [Communications Gateway Setup]
+7. [Cloud Setup]
 
 ## Deployment
-[SuDS V2 Deployment] 
+8. [SuDS V2 Deployment] 
+
+## Other Items 
+9. [Miscellaneous Problems and Solutions]
