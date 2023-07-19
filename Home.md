@@ -8,8 +8,8 @@ For more information about SuDS, check out this repo's [README](https://github.c
 The tutorials below are organized by type and in the recommended order of completion. These pages are also available on the right side of the screen under the `Pages` sidebar. 
 
 ## Pressure Logger
-1. [Pressure Logger Construction](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction) 
-2. [Pressure Logger Precautions](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Precautions)
+1. [Pressure Logger Construction](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction)
+2. [Pressure Logger Precautions](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/2.-Pressure-Logger-Precautions)
 3. [Pressure Logger Setup](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/3.-Pressure-Logger-Setup)
 4. [Pressure Logger Calibration](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/4.-Pressure-Logger-Calibration)
 
