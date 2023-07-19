@@ -22,4 +22,4 @@ The tutorials below are organized by type and in the recommended order of comple
 8. [SuDS V2 Deployment](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/8.-SuDS-V2-Deployment)  
 
 ## Other Items 
-9. [Miscellaneous Problems and Solutions]
+9. [Miscellaneous Problems and Solutions](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/9.-Miscellaneous-Problems-and-Solutions)
