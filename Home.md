@@ -23,3 +23,4 @@ The tutorials below are organized by type and in the recommended order of comple
 
 ## Other Items 
 9. [Miscellaneous Problems and Solutions](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/9.-Miscellaneous-Problems-and-Solutions)
+10.[Notes for Debugging]
