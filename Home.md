@@ -14,7 +14,7 @@ The tutorials below are organized by type and in the recommended order of comple
 4. [Pressure Logger Calibration](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/4.-Pressure-Logger-Calibration)
 
 ## Communications Gateway 
-5. [Communications Gateway Construction] 
+5. [Communications Gateway Construction](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/5.-Communications-Gateway-Construction) 
 6. [Communications Gateway Setup]
 7. [Cloud Setup]
 
