@@ -3,7 +3,7 @@ Welcome to the tutorials_v2 wiki!
 
 Here are the available tutorials to build components of Version 2 of the Sunny Day Flooding (SuDS) framework. 
 
-For more information about SuDS, check out this repo's [README](https://github.com/sunny-day-flooding-project/tutorials) or our [project website](https://tarheels.live/sunnydayflood/).
+For more information about SuDS, check out this repo's [README](https://github.com/sunny-day-flooding-project/tutorials_v2/blob/main/README.md) or our [project website](https://tarheels.live/sunnydayflood/).
 
 The tutorials below are organized by type and in the recommended order of completion. 
 
