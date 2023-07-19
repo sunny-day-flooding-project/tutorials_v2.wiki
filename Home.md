@@ -5,6 +5,7 @@ Here are the available tutorials to build components of Version 2 of the Sunny D
 
 For more information about SuDS, check out this repo's [README](https://github.com/sunny-day-flooding-project/tutorials_v2/blob/main/README.md) or our [project website](https://tarheels.live/sunnydayflood/).
 
-The tutorials below are organized by type and in the recommended order of completion. 
+The tutorials below are organized by type and in the recommended order of completion. These pages are also available on the right side of the screen under the `Pages` sidebar. 
 
 ## Pressure Logger
+1. [Pressure Logger Construction] 
