@@ -28,6 +28,6 @@ _Completed Pressure Logger_
 
 ## Other Items 
 9. [Miscellaneous Problems and Solutions](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/9.-Miscellaneous-Problems-and-Solutions)
-10. [STL Files and Send-Cut Send Files]
+10. [STL Files and Send-Cut Send Files](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing-and-Send-Cut-Send-Files) 
 
 
