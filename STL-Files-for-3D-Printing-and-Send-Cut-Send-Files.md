@@ -17,7 +17,15 @@
 ### Pressure Logger Parts 
 | Item | Link to File | 
 | :--- | :--- |   
+| Pressure Carrier Board | https://drive.google.com/file/d/1dTuynPqtnTpAb-5vIIebX4CmxOkaf21k/view?usp=drive_link |  
+| Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1ov8l8ECNNPs16a54b0priKUfXU6ok2Qp/view?usp=drive_link |  
 
 ### Gateway Parts 
 | Item | Link to File | 
 | :--- | :--- |   
+| Camera Shade | https://drive.google.com/file/d/1ch6J4FMABJNc2nzSAgNedMtYjx7G8Ia8/view?usp=drive_link | 
+| Battery Backplate | https://drive.google.com/file/d/1wZ4PKmjHmX5R1WuxoOh4epJZbTnqIDBX/view?usp=drive_link | 
+| Hinge Spreader | https://drive.google.com/file/d/1Jp-cKsUS72R-53rGIiiMDT_HmboeYNu7/view?usp=drive_link | 
+| Pi Mount | https://drive.google.com/file/d/1kPsmlf_NdTKabTyRzCmfQxoA9HUHPDPQ/view?usp=drive_link | 
+| Solar Panel Cross Members | https://drive.google.com/file/d/1uw-i7D-K-yKtKsJ8KaaSX1K5tdPmTvu4/view?usp=drive_link | 
+| Top  Hinge Plate | https://drive.google.com/file/d/1FgzK9J3aC82Wv5CtUtNCRRWwkONXaGi0/view?usp=drive_link | 
