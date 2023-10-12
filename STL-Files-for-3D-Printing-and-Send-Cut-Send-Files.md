@@ -29,3 +29,9 @@
 | Pi Mount | https://drive.google.com/file/d/1kPsmlf_NdTKabTyRzCmfQxoA9HUHPDPQ/view?usp=drive_link | 
 | Solar Panel Cross Members | https://drive.google.com/file/d/1uw-i7D-K-yKtKsJ8KaaSX1K5tdPmTvu4/view?usp=drive_link | 
 | Top  Hinge Plate | https://drive.google.com/file/d/1FgzK9J3aC82Wv5CtUtNCRRWwkONXaGi0/view?usp=drive_link | 
+
+
+## Constructed Parts
+| Item | Instructions |
+| :--- | : --- | 
+| Camera Angle Bracket (Aluminum) | Order the following part from McMaster-Carr: [Multipurpose 6061 Aluminum 90 Degree Angle](https://www.mcmaster.com/8982K36/). Cut the part so that the width is 3.5", and drill holes in the location specified in the drawing. |
