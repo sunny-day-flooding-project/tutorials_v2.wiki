@@ -33,7 +33,7 @@
 
 ## Constructed Parts
 
-|Camera Angle Bracket (Aluminum) 
+Camera Angle Bracket (Aluminum) 
 
 * Order the following part from McMaster-Carr: [Multipurpose 6061 Aluminum 90 Degree Angle](https://www.mcmaster.com/8982K36/). 
 Cut the part so that the width is 3.5", and drill holes in the location specified in the drawing. See drawing below. 
