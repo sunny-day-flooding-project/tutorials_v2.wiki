@@ -32,6 +32,10 @@
 
 
 ## Constructed Parts
-| Item | Instructions |
-| :--- | : --- | 
-| Camera Angle Bracket (Aluminum) | Order the following part from McMaster-Carr: [Multipurpose 6061 Aluminum 90 Degree Angle](https://www.mcmaster.com/8982K36/). Cut the part so that the width is 3.5", and drill holes in the location specified in the drawing. |
+
+|Camera Angle Bracket (Aluminum) 
+
+* Order the following part from McMaster-Carr: [Multipurpose 6061 Aluminum 90 Degree Angle](https://www.mcmaster.com/8982K36/). 
+Cut the part so that the width is 3.5", and drill holes in the location specified in the drawing. See drawing below. 
+
+<img width="300" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/a62781c4-13f1-40f9-a80f-5f4bd9a30d82">
