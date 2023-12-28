@@ -19,6 +19,7 @@
 | :--- | :--- |   
 | Pressure Carrier Board | https://drive.google.com/file/d/1dTuynPqtnTpAb-5vIIebX4CmxOkaf21k/view?usp=drive_link |  
 | Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1ov8l8ECNNPs16a54b0priKUfXU6ok2Qp/view?usp=drive_link |  
+| Stainless Steel Mounting Ring | https://drive.google.com/file/d/1Vfyg3hTa3qeWTmNwfIHqGC3z8-db2541/view?usp=drive_link | 
 
 ### Gateway Parts 
 | Item | Link to File | 
