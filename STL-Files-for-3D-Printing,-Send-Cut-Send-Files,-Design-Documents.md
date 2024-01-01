@@ -39,6 +39,7 @@ Gateway Dimensions: https://drive.google.com/file/d/1oa13TnwqWyq5mv3D0rvcAhICT8b
 | Pi Mount | https://drive.google.com/file/d/1kPsmlf_NdTKabTyRzCmfQxoA9HUHPDPQ/view?usp=drive_link | 
 | Solar Panel Cross Members | https://drive.google.com/file/d/1uw-i7D-K-yKtKsJ8KaaSX1K5tdPmTvu4/view?usp=drive_link | 
 | Top  Hinge Plate | https://drive.google.com/file/d/1FgzK9J3aC82Wv5CtUtNCRRWwkONXaGi0/view?usp=drive_link | 
+| PCB Plate Reinforcement Angle (stainless steel) | https://drive.google.com/file/d/1dTuynPqtnTpAb-5vIIebX4CmxOkaf21k/view?usp=drive_link
 
 
 ## Constructed Parts
