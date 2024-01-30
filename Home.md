@@ -7,7 +7,7 @@ For more information about SuDS, check out this repo's [README](https://github.c
 
 The tutorials below are organized by type and in the recommended order of completion. These pages are also available on the right side of the screen under the `Pages` sidebar. 
 
-<(placeholder for probe image> <img="300" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d3f32827-e7d0-494c-842b-a848c5b37192">
+<(placeholder for probe image> <img width="300" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d3f32827-e7d0-494c-842b-a848c5b37192">
 
 _Completed Pressure Logger and Gateway_ 
 
