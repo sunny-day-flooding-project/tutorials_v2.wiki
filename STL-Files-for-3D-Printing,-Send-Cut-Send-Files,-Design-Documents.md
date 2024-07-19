@@ -30,17 +30,18 @@ Gateway Dimensions: https://drive.google.com/file/d/10Wj46xWSBi3L30P_v-JaQU7q_r3
 | Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1Dpie2z8VFKv5tUieVps7H4QmjnPyyPVt/view?usp=drive_link |  
 | Stainless Steel Mounting Ring | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
 | Mounting Plate | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
+| Guide Ring | https://drive.google.com/file/d/177VGgy8cve35KUEzn9g3NsY1SpDAfs8y/view?usp=drive_link |
 
 ### Gateway Parts 
 | Item | Link to File | 
 | :--- | :--- |   
-| Camera Shade | https://drive.google.com/file/d/1ch6J4FMABJNc2nzSAgNedMtYjx7G8Ia8/view?usp=drive_link | 
-| Battery Backplate | https://drive.google.com/file/d/1wZ4PKmjHmX5R1WuxoOh4epJZbTnqIDBX/view?usp=drive_link | 
-| Hinge Spreader | https://drive.google.com/file/d/1Jp-cKsUS72R-53rGIiiMDT_HmboeYNu7/view?usp=drive_link | 
-| Pi Mount | https://drive.google.com/file/d/1kPsmlf_NdTKabTyRzCmfQxoA9HUHPDPQ/view?usp=drive_link | 
-| Solar Panel Cross Members | https://drive.google.com/file/d/1uw-i7D-K-yKtKsJ8KaaSX1K5tdPmTvu4/view?usp=drive_link | 
-| Top  Hinge Plate | https://drive.google.com/file/d/1FgzK9J3aC82Wv5CtUtNCRRWwkONXaGi0/view?usp=drive_link | 
-| PCB Plate Reinforcement Angle (stainless steel) | https://drive.google.com/file/d/1dTuynPqtnTpAb-5vIIebX4CmxOkaf21k/view?usp=drive_link
+| Camera Shade | https://drive.google.com/file/d/1yOMCba1P7TEtOVVylUUQXk8VsBf49fb4/view?usp=drive_link | 
+| Battery Backplate | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
+| Hinge Spreader | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
+| Pi Mount | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
+| Solar Panel Cross Members | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
+| Top  Hinge Plate | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
+| PCB Plate Reinforcement Angle (stainless steel) | https://drive.google.com/file/d/1EgUpz0K6lrnmLP-6VrKHFODHuk3m9kbO/view?usp=drive_link |
 
 
 ## Constructed Parts
