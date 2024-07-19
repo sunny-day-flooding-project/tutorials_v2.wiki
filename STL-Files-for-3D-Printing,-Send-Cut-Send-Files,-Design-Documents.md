@@ -1,11 +1,11 @@
 
 ## Design Files 
 
-Pressure Logger: https://drive.google.com/file/d/1n3TwbIRskORTEw2bWXyZDkBZZ8xFLMQd/view?usp=drive_link 
+Pressure Logger: https://drive.google.com/file/d/1IkXzxcm9Pp3gjOk2U7R1jO2QeB_oasP0/view?usp=drive_link
 
-Communications Gateway: https://drive.google.com/file/d/1ujFjcL9DCD1VQMIEiDhzplZ1IC2j3IeA/view?usp=drive_link 
+Communications Gateway: https://drive.google.com/file/d/1cgC41wv6bgTGJhvm0NzTnnagiTr8seJe/view?usp=drive_link
 
-Gateway Dimensions: https://drive.google.com/file/d/1oa13TnwqWyq5mv3D0rvcAhICT8bOzqlS/view?usp=drive_link
+Gateway Dimensions: https://drive.google.com/file/d/10Wj46xWSBi3L30P_v-JaQU7q_r377Inw/view?usp=drive_link
 
 ## STL Files for 3D printing 
 
