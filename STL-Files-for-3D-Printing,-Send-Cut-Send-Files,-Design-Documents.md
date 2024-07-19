@@ -12,24 +12,24 @@ Gateway Dimensions: https://drive.google.com/file/d/10Wj46xWSBi3L30P_v-JaQU7q_r3
 ### Pressure Logger Components 
 | Item | Link to File | 
 | :--- | :--- | 
-| Pressure Sensor Housing | https://drive.google.com/file/d/18aaE9yCe4tiBnpIVHeEtL8PvRaHp7sUu/view?usp=drive_link | 
-| Probe Mounting Block (retaining block) | https://drive.google.com/file/d/1Jc27KMDttCT8-0v4dGBuipymNcETZ_Lk/view?usp=drive_link | 
-| Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1VjmUF5PtQGiaUARoZhGClDZUL94w4iTZ/view?usp=drive_link | 
+| Pressure Sensor Housing | https://drive.google.com/file/d/1aZ4NKQdF7gpeO5uUEEz2cxp5PMqkZEOd/view?usp=drive_link | 
+| Probe Mounting Block (retaining block) | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
+| Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
 
 ### Gateway Components 
 | Item | Link to File | 
 | :--- | :--- |  
-| Charge Controller Mount | https://drive.google.com/file/d/13eC7_6Cv7wVykddszk509RbLsT-aqe75/view?usp=drive_link | 
+| Charge Controller Mount | https://drive.google.com/file/d/1tdlMKig1yWTA--ZB8j6QL-sYvVuuGYs1/view?usp=drive_link | 
 
 ## Send Cut Send Files 
 
 ### Pressure Logger Parts 
 | Item | Link to File | 
 | :--- | :--- |   
-| Pressure Carrier Board | https://drive.google.com/file/d/1dTuynPqtnTpAb-5vIIebX4CmxOkaf21k/view?usp=drive_link |  
-| Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1ov8l8ECNNPs16a54b0priKUfXU6ok2Qp/view?usp=drive_link |  
-| Stainless Steel Mounting Ring | https://drive.google.com/file/d/1Vfyg3hTa3qeWTmNwfIHqGC3z8-db2541/view?usp=drive_link | 
-| Mounting Plate | https://drive.google.com/file/d/1xLGgefJgu6PzATjsuFiQME-NV9xuD8kS/view?usp=drive_link | 
+| Pressure Carrier Board | https://drive.google.com/file/d/1EgUpz0K6lrnmLP-6VrKHFODHuk3m9kbO/view?usp=drive_link |  
+| Pipe Centering Disk (lower guide ring) | https://drive.google.com/file/d/1Dpie2z8VFKv5tUieVps7H4QmjnPyyPVt/view?usp=drive_link |  
+| Stainless Steel Mounting Ring | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
+| Mounting Plate | https://drive.google.com/file/d/1v7rKfNQeew5np9BGd30EwTBtivGZxQeA/view?usp=drive_link | 
 
 ### Gateway Parts 
 | Item | Link to File | 
