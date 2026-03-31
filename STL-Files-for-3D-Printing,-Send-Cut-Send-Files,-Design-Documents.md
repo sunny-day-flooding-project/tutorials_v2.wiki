@@ -20,6 +20,7 @@ Gateway Dimensions: https://drive.google.com/file/d/10Wj46xWSBi3L30P_v-JaQU7q_r3
 | Item | Link to File | 
 | :--- | :--- |  
 | Charge Controller Mount | https://drive.google.com/file/d/1tdlMKig1yWTA--ZB8j6QL-sYvVuuGYs1/view?usp=drive_link | 
+| Camera Mount (can be 3D printed) | https://drive.google.com/drive/folders/1xY5XFlws_7KXC10t257jvotEwCPimre_?usp=drive_link| 
 
 ## Send Cut Send Files 
 
@@ -42,11 +43,12 @@ Gateway Dimensions: https://drive.google.com/file/d/10Wj46xWSBi3L30P_v-JaQU7q_r3
 | Solar Panel Cross Members | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
 | Top  Hinge Plate | https://drive.google.com/file/d/1IaqgzsPQTqACdagRFqW4QAyFdafFDGBo/view?usp=drive_link | 
 | PCB Plate Reinforcement Angle (stainless steel) | https://drive.google.com/file/d/1EgUpz0K6lrnmLP-6VrKHFODHuk3m9kbO/view?usp=drive_link |
+| Camera Mount (or can be machined) | https://drive.google.com/drive/folders/1xY5XFlws_7KXC10t257jvotEwCPimre_?usp=drive_link| 
 
 
 ## Constructed Parts
 
-Camera Angle Bracket (Aluminum) 
+Solar Panel Angle Bracket (Aluminum) 
 
 * Order the following part from McMaster-Carr: [Multipurpose 6061 Aluminum 90 Degree Angle](https://www.mcmaster.com/8982K36/). 
 Cut the part so that the width is 3.5", and drill holes in the location specified in the drawing. See drawing below. 
