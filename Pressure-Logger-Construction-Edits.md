@@ -494,11 +494,11 @@ After the wiring has been inserted into a connector, take the ends of the red an
 * Gather the coaxial cable. 
 * Cut the grey and white wires with a couple of inches remaining and splice on the coaxial cable using the center conductor. Trim off the shield neatly.
 * At the other end of the coaxial cable, crimp on the sockets that go in the connector and leave those shields exposed for later access.  
-* Crimp Molex female adapters to the coaxial cable's shielding in order to solder it to the grounding wire. 
 
 <img width="300" alt="12C Signal Crosstalk Fix Step 1" src="https://github.com/user-attachments/assets/5d724411-0c18-48b8-b268-0705760e1e87"> 
 
 * Then, remove the old grey and white wires from the connector and insert the coaxial cable into the appropriate spots. Clip the ground wire so the two shields and the two clipped ends of the ground wire can be connected together. Place heat shrink on the wire before soldering and testing. 
+* Crimp Molex female adapters to the coaxial cable's shielding in order to solder it to the grounding wire. 
 
 <img width="300" alt="12C Signal Crosstalk Fix Step 2" src="https://github.com/user-attachments/assets/b8c9d777-94e9-4879-b02e-930c8e666088">
 
