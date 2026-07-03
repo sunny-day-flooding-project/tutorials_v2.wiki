@@ -1,0 +1,642 @@
+## Table of Contents
+
+1. [Tutorial Overview](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction#tutorial-overview)
+2. [Hardware and Equipment](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction#hardware--equipment)
+3. [Building Electronics Carrier](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#building-electronics-carrier)
+4. [Electronics Carrier and Mounting Plate Assembly](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#electronics-carrier-and-mounting-plate-assembly) 
+5. [PVC Housing](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/Pressure-Logger-Construction#pvc-housing)
+6. [Pressure Sensor Assembly](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#pressure-sensor-assembly) 
+7. [Final Pressure Logger Assembly](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#final-pressure-logger-assembly) 
+8. [Testing Steps and Known Issues](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#testing-steps-and-known-issues)
+
+## Tutorial Overview 
+
+The Pressure Logger is the part of the Sunny Day Flood Sensor (SuDS) that is installed in the storm drain or on a pole cut to a specific length for each specific location. The key components include the pressure transducer, the OpenLog Artemis (OLA) and Bluetooth Low Energy board (BLE) which work together to send data to the Communications Gateway. All electronics and batteries are secured in PVC housing that is waterproof. 
+
+<img width="400" alt="Fully built pressure logger" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/497aa92e-1c44-4856-8d25-4d0e877303ee"> 
+
+
+_Fully built pressure logger_ 
+
+## Hardware & Equipment
+
+Note: Each item has been hyperlinked to a website where it can be purchased from. Items that must be 3D printed or custom-ordered from SendCutSend are hyperlinked to the corresponding file for ordering or 3D printing. The files for such components can be found [**here**](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing-and-Send-Cut-Send-Files) or by clicking on the specific component. 
+
+The design files for the probe are located [**here**](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents#design-files) and indicate which components must be custom-ordered or 3D printed, and include the part numbers of the components that can be ordered from general vendors. 
+
+### Hardware List 
+| Name | Amount Required | Picture | 
+| :--- | :--- | :--- |
+| [Open Log Artemis](https://www.sparkfun.com/products/16832) | 1 | <img width="100" src="https://cdn.sparkfun.com//assets/parts/1/5/7/5/3/16832-SparkFun_OpenLog_Artemis-01.jpg"> |
+| [Proteus Carrier PCB](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ccf0b3cf-22e7-412b-918c-59e682d75c5f">
+| [Bluefruit LE UART Friend](https://www.adafruit.com/product/2479) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/3f5b3c45-ab1f-4ab6-a9ed-96b42650f222"> |
+| [4-40 Nylon Insert Lock Nuts](https://www.mcmaster.com/catalog/129/3594/91831A005) | 9 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/12d8d7b1-fb51-4f83-852a-e2886d74db44"> | 
+| [4-40 X 7/16" Pan Head Screw](https://www.mcmaster.com/catalog/129/3390/91772A109) | 5 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/aa5f96e0-d9c4-4812-b9f0-9e14d5f9e71b"> |
+| [4-40 X 3/16" Nylon Screw](https://www.mcmaster.com/catalog/129/3396/94735A716) | 3 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d4267a37-cd01-435e-a9e9-476fb24291f5"> | 
+| [4-40 X 3/8" Flat Head Screw](https://www.mcmaster.com/catalog/129/3431/91771A108) | 4 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/80f13cdd-7a28-4c75-b98e-ee06883ec102"> | 
+| [4-40 X 1/2" Pan Head Screw](https://www.mcmaster.com/catalog/129/3390/91772A110) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/891abdf0-fc51-4685-af7b-d8579d9d44ff"> |
+| [Battery Holder](https://www.digikey.com/en/products/detail/mpd-memory-protection-devices/BH13DL/2439284?s=N4IgTCBcDaIEIAkCMBmAIgGRAXQL5A) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/6925bf10-ce36-40ae-890b-ae829ad9785c"> |
+| [Lower Guide Ring](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 |<img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/2d2e30b9-49d2-498d-a774-d8a9c0b2320a"> | 
+| [Retaining Block (3D Printed)](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/c70f1965-45b2-4a69-a64c-4fa20c83ada6"> | 
+| [Stainless Steel Mounting Ring](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/c687cb9f-565f-45fa-a05c-93d39e1f3878"> | 
+| [6-32 X 2 1/4" Pan Head Screw](https://www.mcmaster.com/catalog/129/3391/91772A167) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/925ae622-b472-407f-9389-d946fa36f937"> | 
+| [Blue Robotics Vent and Plug](https://bluerobotics.com/store/cables-connectors/penetrators/vent-asm-r1/) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ad800e31-55eb-41e8-b4a0-29f97c50c663"> |
+| [4-40 Nylon Hex Nut](https://www.mcmaster.com/catalog/129/3586/94812A200) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/9a88778c-8c78-4fec-846f-9969f8251f62"> |
+| [D-cell Alkaline Batteries](https://www.amazon.com/Coppertop-Batteries-Long-lasting-All-Purpose-Household/dp/B00164H4AI/ref=sr_1_2_sspa?crid=1TEIQGGOCFA4S&keywords=d-cell%2Balkaline%2Bbatteries&qid=1703798488&s=hpc&sprefix=d-cell%2Balkaline%2Bbatteries%2B%2Chpc%2C89&sr=1-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1) | 3 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/6da6c5fc-736e-4719-93db-c83df2d7c572"> | 
+| [2" Schedule 40 Adapter Socket X 2 NPT male](https://www.mcmaster.com/catalog/129/116/4880K66) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/a74761c1-e202-4213-8131-56d24d26610a"> |
+| [2" Schedule 40 PVC Pipe (cut to 9.5")](https://www.mcmaster.com/products/pipe/standard-wall-plastic-pipe-for-water/pipe-size~2/color~white/?s=pipe) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/969c0364-45f9-4a94-83a6-812dcc57d17c"> |
+| [PVC Straight Reducer 2" Female to 3/4" Female](https://www.supplyhouse.com/Spears-429-248-2-x-3-4-PVC-Schedule-40-Reducer-Coupling?utm_source=bingad&utm_medium=Shopping_Plumbing&utm_campaign=Shopping_X_Plumbing_X_SSC_New&utm_campaignid=590325011&utm_adgroupid=1236951685969691&utm_targetid=pla-4580909059023858&utm_product_id=429-248&utm_matchtype=e&utm_keyword=default&utm_adtype=&utm_adgroup=Rough-In%20Fittings_X_X_X&utm_searchquery=PVC%20Straight%20Reducer%202%22%20Female%20to%203%2F4%22%20Female&utm_category=Plumbing&msclkid=8eb0815de4921cfe1163eb430ec257d5)) | 1 | <img width="100" src="https://d3501hjdis3g5w.cloudfront.net/images/products/zoom/429-248spears01jan26.jpg"> |
+| [2" PVC Cap](https://www.mcmaster.com/catalog/129/115/4880K847) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/c6bd91c3-c728-4a19-b21d-2c498cc27441"> | 
+| [Inline Tee Adapter 2" Socket X 2 NPT](https://www.mcmaster.com/catalog/129/116/4880K397) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/dbeb0bf0-6c00-4862-aa98-a9f720d3f963"> |
+| [4-40 3/16" Nylon Spacer](https://www.mcmaster.com/catalog/129/3669/94639A704) | 2 | <img width="100" src="https://githu![alt](url)b.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/138a2c0b-d645-428a-a46a-d70dfb13601e"> | 
+| [Non-Hardening Thread Sealant](https://www.mcmaster.com/catalog/129/3878/5477K16) | To be applied to pipe threads of adapter socket | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/225d50ed-11ed-4f06-b55f-2a88606fb359"> | 
+| [Pressure Sensor Connector 4-pin Microfit](https://www.digikey.com/en/products/detail/molex/0430250408/4481508?s=N4IgTCBcDaIAwBYDMcwFZFwBwgLoF8g) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/de55a74a-f084-44fe-99c8-a228e17616e0"> |
+| [Battery Connector 2-pin Microfit](https://www.digikey.com/en/products/detail/molex/2064610200/10209699?utm_source=oemsecrets&utm_medium=aggregator&utm_campaign=buynow) | 1 | <img width="100" src="https://github.com/user-attachments/assets/937a65a1-d3e6-402e-be6a-4b0501e2383a"> | 
+| [Connector Contacts](https://www.digikey.com/en/products/detail/molex/0430300009/252481?s=N4IgTCBcDaIAwBYDMcV3QThAXQL5A) | 6 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d435181b-ebc4-4b9d-b8df-6b49151bab71"> | 
+| [Mounting Plate (1/8" 5052 Aluminum Stock Laser Cut](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ad0451e6-97c3-4c20-a84e-e12bd218d50f"> | 
+| [m2.5 X 5mm Nylon Hex Standoff](https://www.mcmaster.com/catalog/129/3680/95783A050) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/3fc8ffd9-ac3d-4fdc-a054-0e7d4f7607e8"> | 
+| [m2.5 Nylon Hex Nut](https://www.mcmaster.com/catalog/129/3586/93800A350) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/3a64ab2a-1765-4122-b314-6975319acf5f"> | 
+| [m2.5 X 5mm Nylon Screw](https://www.mcmaster.com/catalog/129/3396/92492A709) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/26e35377-303d-47aa-9b24-306f50725fb2"> | 
+| [4-40 x 1/2" Nylon Screw](https://www.mcmaster.com/catalog/129/3396/94735A722) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ee50646e-fc61-44af-b571-12842fd7e694"> | 
+| [Oatey Clear PVC Primer](https://www.homedepot.com/p/Oatey-8-oz-Clear-CPVC-and-PVC-Primer-307511/202985691) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ac77a2ef-1c10-4105-b061-1b3e4dc67545"> | 
+| [Oatey Clear PVC Cement](https://www.homedepot.com/p/Oatey-8-oz-Regular-Clear-PVC-Cement-310133/100345577) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/fdc5c2a5-d73a-43f6-ab56-13509e077216"> | 
+| [Internal Retaining Ring for 14mm I.D.](https://www.mcmaster.com/catalog/129/3704/98394A427) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/09a5f6e9-3ecc-4ff0-bd76-4d92b8fe8a11"> |
+| [Sintered Stainless Steel Filter-10 Micron](https://www.mcmaster.com/catalog/129/469/9446T32) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d3aae606-c572-484f-a0cc-2d9f7ec8eff8"> | 
+| [Pressure Sensor Housing](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/STL-Files-for-3D-Printing,-Send-Cut-Send-Files,-Design-Documents) | 1 | See design file-housing should be printed using plastic with low water absorption |
+| [Miniature Altimeter Module](https://www.te.com/usa-en/product-MS580305BA01-00.html) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/098fe9e0-150a-41cc-8afa-17bf9e4f18b9"> | 
+| [Pressure Sensor Breakout PCB (see separate list under Carrier PCB and Pressure Components)](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#carrier-pcb-and-pressure-components-list) | 1 |
+| [3/4" Schedule 40 PVC Pipe (cut to 24")](https://www.mcmaster.com/products/pipe/pipe-size~3-4/standard-wall-plastic-pipe-for-water/color~white/?s=pipe) | 1 | <img width="100" src="https://static.grainger.com/rp/s/is/image/Grainger/5AFJ6-R3020-1_v1?$adapimg$&hei=804&wid=804"> | 
+| [Devcon 2-TON Epoxy](https://www.rshughes.com/p/Devcon-2-Ton-Clear-Two-Part-Epoxy-Adhesive-Base-Accelerator-B-A-25-Ml-Tube-14310/078143_14310/?gad_source=1&gclid=Cj0KCQiA1rSsBhDHARIsANB4EJaXHn7PvC-NjQqPiRjUGhnLk16ZKWfqMQdm1SEZZUUcw9SsNhmUvNEaAo4EEALw_wcB)  | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/b125910d-5c22-440f-b5b0-eac6ed7b3b4f"> | 
+| [Chemplex 710 Silicon Compound](https://www.amazon.com/Chemplex-5-3oz-Tube-Fuser-Grease/dp/B00IN6ZKWQ) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/92f5a23f-af3e-47f0-ad41-39c2432a1aa1"> |
+| [3M Scotch-Weld Acrylic Adhesive](https://www.digikey.com/en/products/detail/3m/DP8425NS%2520GRN%252045ML/7695029?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_High%20ROAS%20Categories&utm_term=&utm_content=&gad_source=1&gclid=Cj0KCQiA1rSsBhDHARIsANB4EJYLg2h5atY9l5TeFqCFoujNGqQotOfuUmsdH_BjyACpzraRcEZTM6QaAv78EALw_wcB) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/cee65f9e-4721-4d6b-9071-ff957897ab38"> | 
+| [O-Ring Silicon Grease (O-Lube for silicon rings)](https://www.super-lube.com/o-ring-silicone-grease-93003) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ec55b07f-5c8d-4358-af83-e39e21220693"> | 
+| [Heat Shrink](https://www.amazon.com/650pcs-Shrink-Tubing-innhom-Approved/dp/B07WWWPR2X/ref=sr_1_1_sspa?hvadid=664381657194&hvdev=c&hvlocphy=9010169&hvnetw=g&hvqmt=e&hvrand=1134246330697173229&hvtargid=kwd-341631528701&hydadcr=3644_13689797&keywords=wiring%2Bheat%2Bshrink%2Btubing&qid=1703886259&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)  | 1 roll | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/91d635fe-405b-42ad-83f1-0b1943648100"> | 
+| [Coaxial Cable](https://www.amazon.com/superbat-RG-316-Coaxial-Flexible-Lightweight/dp/B09B27L8VV/ref=sr_1_11?crid=WCVGFFIZTTLY&dib=eyJ2IjoiMSJ9.RKBhOgOq5ehFr2yXP30tICWQgeB_b7HqNL02_GycuepqD5h0SL4Fph9aA_h8gxuSenWnbyJypjHruy4cMN59EKJWrrNy0ZOhk1lHfRRbz2ynxfbEvmBFdrDuE5D1G2fTPVb9y2MJN4KZ_uC0lHtY8sAh92CU5fFNSyI-VVsrmXUn_wFoJmggaUOxWbuuZuCKmqKxRCHwhFPjR6A9vCeYyzfq7cdSAfDZfua6zcbM7o4.uR_6kf58plMbqZ9GFRSCqL4qywB4gT_QnP5o29YtVl0&dib_tag=se&keywords=ultra%2Bthin%2Bmarine%2Btinned%2Bcoaxial%2Bcable&qid=1727359533&sprefix=ultra%2Bthin%2Bmarine%2Btinned%2Bcoaxial%2Bcable%2Caps%2C120&sr=8-11&th=1) | 1 | <img width ="100" src="https://github.com/user-attachments/assets/fd59f2a7-2f2c-4d1c-8ec2-31834512d034"> |
+
+
+### Carrier PCB Components List
+| Name | Amount Required | Picture | 
+| :--- | :--- | :--- |
+| [10uF CER CAP 0805](https://www.tti.com/content/ttiinc/en/apps/part-detail.html?partsNumber=GCM21BR71A106ME22L&mfgShortname=MUR&productId=1174966032&minQty=30000&autoRedirect=true) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/03a7d93c-227f-43fc-8e8d-ffc7177ecc04"> | 
+| [0.1 uF CER CAP 0805](https://www.kemet.com/en/us/capacitors/ceramic/product/C0805C104M5RACAUTO.html) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/7f0a1b1c-4558-4850-8349-27e5a7a5a779"> | 
+| [10k OHM Resistor 0805](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCF0805DTE10K0/1708247?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDaIA7AMwIC6AvvYQExkgBKAcgMIBiADHH4BWACIAVAKJh%2BAaX4gGQA&utm_campaign=buynow&utm_medium=supplier&utm_source=738) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/036f56d5-7237-477a-81c3-15915d22870d"> | 
+| [470k OHM Resistor 0805](https://www.digikey.com.au/en/products/detail/panasonic-electronic-components/ERJ-PB6D4703V/6214106) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/8b880725-1a3b-4154-a535-b2dc94defd88"> | 
+| [1M OHM Resistor 0603](https://www.digikey.com.au/en/products/detail/panasonic-electronic-components/ERJ-3EKF1004V/196033?s=N4IgTCBcDaIKICUBSBaAzHA0gMQIwAZ8AWANRAF0BfIA) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/7296c1cd-b8f4-4e44-a0c7-04242871444c"> |
+| [N-CH MOSFET 60V SOT23](https://www.digikey.com/en/products/detail/onsemi/2N7002KT1G/1792138) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/4728e986-91c8-42c6-ab99-25a2fac217da"> |
+| [MOSFET BVDSS: 8V-24V SOT23](https://www.digikey.com/en/products/detail/diodes-incorporated/DMP2070UQ-7/16398831?s=N4IgTCBcDaICIFkAKYAMB2VBVAigWnRAF0BfIA) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/a50e589d-3134-4262-885b-f5bb7a5c1d0e"> | 
+| [Right Angle 2POS Header](https://www.molex.com/en-us/products/part-detail/2125280201) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ecdede53-fe12-4da9-a38e-6a2490efee99"> | 
+| [JST SH 4-Pin R/A Connector](https://www.adafruit.com/product/4208) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/c5c730fc-60a4-4745-a589-1b9bbff727e9"> | 
+| [Right Angle 4POS Header](https://www.molex.com/en-us/products/part-detail/430450400) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/bc9b015e-2b14-4cae-9c05-4cb1434c9c86"> | 
+| [Stemma QT QWIIC JST](https://www.adafruit.com/product/4210) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/7df7d638-4f7b-4453-91fe-a8f5b6bf699f"> | 
+| [Female Headers for Artemis and Bluefruit Modules](https://www.amazon.com/Single-Straight-Female-Connector-arduino/dp/B09T61HCK2/ref=asc_df_B09T61HCK2?tag=bingshoppinga-20&linkCode=df0&hvadid=80058400532145&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=80188&hvtargid=pla-4583657881430665&psc=1&msclkid=a1287d35999411542ee3172b758ee4be)  | 2 | <img width="100" src="https://m.media-amazon.com/images/I/41lH8KZEWWL._SX466_.jpg"> | 
+| [Microsd Card](https://www.amazon.com/sk=microsd+card&hvadid=490238626972&hvdev=c&hvlocphy=9009732&hvnetw=g&hvqmt=e&hvrand=144970855323398067&hvtargid=kwd1899823465&hydadcr=24663_13446936&tag=googhydr-20&ref=pd_sl_6z2n6xf9j1_e) | 1 | <img width="100" src="https://github.com/user-attachments/assets/385d432e-2b82-46ff-a18f-c90c855018fb"> | 
+
+
+### Pressure Components List
+| Name | Amount Required | Picture | 
+| :--- | :--- | :--- |
+| [Miniature Altimeter and Diving Module](https://www.digikey.com/en/products/detail/te-connectivity-measurement-specialties/ms580305ba01-00/5277630) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/23c227f1-59c9-415d-a860-ae22f5380ade"> |
+| [Diode Schottky 15V 1A Powermite](https://www.digikey.com/en/products/detail/microchip-technology/UPS115UE3-TR7/2754182?s=N4IgTCBcDaIKoAUDKBGFBWOBRAzAegBUAlAdhAF0BfIA) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/edfac8af-526d-4224-bd72-a2c7544736a7"> |
+| [TVS Diode 3.3VWM 10.3VC DO214AA](https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SMBJ3V3-E3-52/1147817?s=N4IgTCBcDaIMoFkBCApAzANTQWgKJoHoBWCAXQF8g) | 1 (note that this part provides over-voltage protection but can be left off if desired) | <img width ="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/83718a22-4731-46f2-950a-1d2e863a20b6"> | 
+| [0.1 uF Ceramic Capacitor](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/cl10b104jb8nnnc/3886691) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/ad8b63b3-ee1d-4945-afe6-93202705558a"> | 
+| [RES SMD 2K OHM 1% 1/4W 0603](https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERJ-H3EF1002V/13877913?s=N4IgTCBcDaIKICUBSBaAEgZjgMQIwAZ8wA1EAXQF8g) | 2 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/45e55537-531f-4b4f-9560-e617ae515f18"> | 
+| [12C Clock Line, 22 Ga White](https://www.wiremasters.com/product/M16878-4-BFE-9) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/85d94ae6-0d8c-4581-81e5-eb0e2da17619"> | 
+| [12C Data Line, 22 Ga Gray](https://www.wiremasters.com/product/M16878-4-BFE-8) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/1e066004-1a0d-4108-9c12-7d7251a1a290"> | 
+| [Ground, 22 Ga Black](https://www.wiremasters.com/product/M16878-4-BFE-0) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/52cd6b9a-2b9a-4020-9cad-ecec664b7fa4"> |
+| [3.3VDC, 22 Ga Red](https://www.wiremasters.com/product/M16878-4-BFE-2) | 1 | <img width="100" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d60ece9b-9785-4b5a-9be0-5ffaa3b55e6e"> |
+### Equipment List 
+* Ratcheting PVC cutter
+* Measuring tool
+* X-acto knife
+* Voltmeter
+* Soldering iron
+* Solder Sucker
+* DuPont Connector Crimper
+* Screwdriver
+* Wire stripper
+* Extractor Tool
+* Snap Ring Pliers
+* Large File
+* Deburring Tool
+
+## Initial Steps
+* The first step before proceeding should be to 3D print the required sensor housings and retaining blocks, as seen above in the equipment list. 
+* Please read the entire pressure logger construction section before proceeding. 
+
+At various locations in the wiki, there will be sections where you will need to test various sensor components before proceeding. Additionally, there are known sensor difficulties that should be accounted for. Those instructions and notes can be found at [Testing Steps and Known Issues](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#testing-steps-and-known-issues)
+
+## Building Electronics Carrier
+
+The version 2 design uses the Open Log Artemis (OLA) board along with the Bluetooth Low Energy (BLE) attached to the Proteus carrier board. When working with electronic boards, make sure you are ground and handle all electronics on a static mat. Also, use caution when removing OLA and BLE boards as there is a potential to bend the pins holding the boards in place.
+
+### Carrier Board Assembly
+
+First, gather the following parts:  
+* 10uF Ceramic Capacitor 0805 
+* .1uf CER CAP  
+* 10k OHM Resistor 0805 
+* 470k OHM Resistor 0805 
+* 1M OHM  Resistor 0603 
+* N-CH MOSFET 60V SOT23 
+* MOSFET BVDSS: 8V-24V SOT23 
+* Right angle 2POS Header
+* JST SH 4-Pin R/A Connector 
+* Right Angle 4POS Header 
+
+First, solder the initial parts on the Proteus printed carrier board in the following order:   
+
+1. 10uF CER CAP 0805 to the connection pads marked C1. 
+2. 0.1 CER CAP 0805 to connection pads marked C2.  
+3. 10k OHM Resistor 0805 to connection pads marked R2.  
+4. 470k OHM Resistor 0805 to connection pads marked R3.  
+5. 1M OHM Resistor 0603 to connection pads marked R4.  
+6. N-CH MOSFET 60V SOT23 to connection pads marked Q1.  
+7. MOSFET BVDSS: 8V-24V SOT23 to connection pads marked Q2.  
+8. Right Angle 2POS Header to the connection marked J1.  
+9. Right Angle 4POS Header to the connection marked J3.  
+10. JST SH 4-Pin R/A Connector to connection marked J2. 
+     * Note: Connections between each pad **must be kept separate**. It may be useful to do one corner connection first, and then place the 4-Pin connector onto that connection. Once the connector has been attached to one pad, it may be easier to then solder the remaining corner connections and gently push the 4-Pin Connector into place. Once the connector has been fully soldered into place, solder the remaining connections, while being careful to avoid joining connections.  
+
+<img width="300" alt="Carrier Board Assembly" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/5494dc44-9409-4bec-a415-320a2b21e0cc">
+
+_Top of Carrier Board_  
+
+Once the top of the carrier board has been soldered, flip the Proteus PCB over and create a jumper connection on the pads marked Jumper2.  
+Also must solder the bottom of the J1 and J3 pins, which are visible on the backside of the board.  
+
+<img width="300" alt="Bottom of Carrier Board Assembly" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e58d3372-e876-46ff-a277-64bc25743156"> 
+
+Note: It is important to wash the carrier board after soldering with isopropyl alcohol and a toothbrush to clear excess rosin.  
+
+_Bottom of Carrier Board_ 
+
+Flip the board back over. 
+
+Take two of the female headers for the Artemis and Bluefruit Modules.  
+
+Take one of the female headers, and place the pins in the 8 vertical holes under the U1 labeling and then place the other socket in the 8 vertical pin holes under the U2 labeling. The black segment of the socket should be exposed above the top of the PCB and the sharp end of the pins should be exposed on the bottom side of the PCB. 
+ 
+Once all female headers are pushed into place, flip the board over and solder each socket into the board.  
+    
+* Note: When soldering the vertical pins into place, each connection should form a volcano-shaped dome on the connection pad with the bottom widening toward the base of the pad. The pad should be completely covered by the solder.  
+
+<img width="300" alt="Sockets for OLA and BLE Board soldering" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/aa854be2-3dce-4866-964e-d6252ac0b302"> 
+
+_Orientation of sockets through bottom of PCB_ 
+
+Once the socket pins have been soldered into place, take a pair of pliers and remove the excess length from each pin so that the PCB can be flush with the tabletop. When removing the excess length off each pin, snip the pins into a shop towel to prevent injury and losing the pins.  
+
+Next, prepare to attach the BLE and Artemis Boards to the Proteus PCB.  
+
+### Attaching Artemis and BLE Boards
+
+First, the MEAS Jumper on the OLA board must be cut. 
+
+* Use an x-acto knife or similar to cut the MEAS jumper on the OLA board (as described in the "Vin Pin" section in [SparkFun's OLA Overview](https://learn.sparkfun.com/tutorials/openlog-artemis-hookup-guide/hardware-overview)). Before powering on the pressure logger, either by battery or via computer, make sure you read the [Pressure Logger Precautions](../wiki/2.-Pressure-Logger-Precautions). Since we are cutting the MEAS Jumper, you must be careful powering the OLA so that you don't fry the board. 
+* Use a voltmeter on Ohm setting to check resistance between the 2 connected pins – before cut, it should be 0 (no resistance), after the cut you should see a large reading (e.g., mega-ohm order of magnitude).
+
+<img width="300" alt="Where to cut OLA Board" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/c596cb6b-2977-41f7-aca2-2e264e0841f5"> 
+
+_Where to cut MEAS jumper_ 
+
+Once the OLA board has been cut, prepare to attach the OLA and BLE to the PCB.  
+
+Next, orient the board so that the labeling U1 and U2 are toward the top of the PCB and POUT1 and QOUT1 are toward the bottom.  
+
+Take the pins that have been cut off and insert 8 pins into each of the exposed socket holes. The narrower end of the pin should go into the socket.  
+
+Slide the OLA board onto the line of pins to the left of the labeling U1 and POUT1.   
+
+* The pins should slide through the vertical line of holes to the right of the MEAS label on the OLA Board.  Additionally, the holes in the corners of the OLA board should line up with the holes on the PCB.  
+
+Then, with the board still oriented the same way, slide the BLE board onto the remaining line of pins under the labeling U2. The pins should go through the vertical line of holes in the BLE board. 
+
+* Like the OLA board, the holes in the right side of the BLE board should line up with holes in the PCB once the BLE has been put into place.
+
+Similar to how the pins were soldered on the bottom of the PCB, solder the pins to the top of the OLA and BLE. 
+
+Using the pliers, cut off the end of the pins so that only the part that was soldered into place remains. 
+Remember **solder first** and **cut second**. 
+
+<img width="300" alt="PCB with OLA and BLE Boards" src=" https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/6e554287-aeaf-4fdc-bcc0-1c29b9f567d2"> 
+
+_PCB with OLA and BLE boards attached_ 
+
+
+
+Next, prepare to solder a jumper cable starting from the POUTSM connection to fit into the PIN1 connection.  
+
+Taking a small part of the black ground wiring, cut a small segment of wire to connect the holes labeled POUTSW and PIN1. Ensure that both ends of the cable have been stripped, exposing a small length of wire.  
+
+Insert the wiring from the top of the PCB so that the exposed end of the wiring is barely poking through the bottom of the board. Solder the bottom of the exposed wire on the bottom of the carrier board so that the wire is held into place and the connection is stable.
+
+* May be easier to insert one wire end at a time and solder one end into place before moving onto the other wire end. 
+
+<img width="300" alt="Soldering wire jumper" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d6509db6-0ce6-4955-8121-035a15784e00"> 
+
+_Soldering Wire Jumper into PCB_ 
+
+<img width="300" alt="Orientation of wire jumper in PCB" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/405c23d0-4182-466d-be8e-200c1742e0d9"> 
+
+_Orientation of Wire Jumper in PCB_
+
+Finally, take the Stemma QT QWIIC JST cable. Push one end of the cable into the 4-pin connector soldered into the J2 connection on the PCB and push the other end into the QWIIC connector on the OLA board.   
+
+After this step, gather the following items to stabilize the Pi stack prior to installing the Pi on the mounting plate: 
+ 
+* 4-40 x 3/16" Nylon Screws (3) 
+* 4-40 Nylon Insert Lock Nuts (3) 
+* 4-40 x ½ Nylon Screw (2) 
+* 4-40 x 3/16" Nylon Spacer (2) 
+* 4-40 Nylon Hex Nut (5)  
+* M2.5 x 5mm Nylon Screw (2)  
+* M2.5 x 5mm Nylon Hex Standoff (2)
+* M2.5 Nylon Hex Nut (2) 
+
+Start by setting the 4-40 nylon insert lock nuts, 4-40 x 3/16" nylon screws, and 3 of the 4-40 nylon hex nuts aside for now. These will be used later to further secure the PCB to the mounting plate.  
+
+First, stabilize the BLE board:  
+
+* Take the m2.5 x 5mm nylon hex standoffs and place them through the 2 holes in the end of the BLE board that align with the 2 holes in the rightmost side of the PCB board. The wider end of the standoffs should be beneath the BLE board and the skinnier end should be exposed above the BLE board. 
+* Take the m2.5 nylon hex nuts and twist them onto the top of the standoffs until the hex nuts are flush with the BLE board and the standoffs are held into place. 
+* Take the m2.5 x 5mm nylon screws and screw them into the bottom of the standoffs, completely securing the BLE to the carrier board 
+
+Next, stabilize the OLA board: 
+
+* 4-40 x 3/16" nylon spacers and align them beneath the two leftmost holes in the OLA board that also align with the carrier board. The spacers should be in between the OLA board and the carrier board.  
+* Take the 4-40 x ½ nylon screws and screw them through the bottom of the PCB and through the spacer so that the threads of the screws are exposed above the OLA board.  
+* Take the 2 remaining 4-40 nylon hex nuts and screw them onto the threads of the exposed screws until the hex nuts are flush to the OLA board. The OLA board should now be completely secured to the PCB.  
+
+<img width="300" alt="Top View of PCB Stack" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e034d911-4d3c-4adc-b069-b2acab95f75b"> 
+
+_Top View of PCB Stack_ 
+
+<img width="300" alt="Side View of PCB Stack" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e2a0b120-6108-4fc2-bd71-292e766693ee"> 
+
+_Side View of PCB Stack_
+
+The BLE and OLA Boards should now be completely secured to the Proteus Carrier Board and ready to be mounted to the mounting plate. 
+
+## Electronics Carrier and Mounting Plate Assembly
+
+Gather the following items:  
+
+* M2.5 x 5mm Nylon Hex Standoff (3)  
+* 4-40 x 3/16" Nylon Screws (3)  
+* 4-40 x 7/16" Pan Head Screws (4) 
+* The remaining 4-40 Nylon Hex Nuts (3)  
+* The remaining 4-40 Insert Lock Nuts (10)
+* 4-40 x 3/8" Flat Head Screws (4) 
+* 4-40 x ½" Pan Head Screws (2)  
+* Mounting Plate 
+* Battery Holder 
+* Lower Guide Ring 
+* Retaining Block 
+* Heat Shrink 
+
+Prior to beginning mounting plate assembly, the battery holder wiring needs to be prepared:  
+
+* Take the spools of red and black wiring and cut off a length of approximately 12-13 inches of the black wire and 2.5-3 inches for the red wiring. 
+* Take the 2 connector contacts and crimp one end of each type of wiring into a connector contact. One end of each wire should still have exposed wiring and the other end of each wire should have a contact attached.  
+* Take the red wiring and solder the end with the exposed wiring to the connection on the front of the battery holder (positive end). Once the wiring has been soldered to the battery holder, apply heat shrink to the solder around the connection and the wiring so that the solder is completely covered by the heat shrink.  
+* Take the black wiring and solder the end with the exposed wiring to the connection on the back of the battery holder (the end with the spring). Once the wiring has been soldered to the battery holder, apply heat shrink around the soldered connection and wiring.  
+* Take the battery connector 2-pin microfit. Insert the connector crimped to the black wiring in the top slot in the microfit and the red wire connector in the bottom slot.  
+
+Then, begin mounting plate assembly. 
+
+First, attach the lower guide ring to the mounting plate:  
+
+Take the mounting plate,  2 of the 4-40 x ½" pan head screws, the lower guide ring, and 2 of the 4-40 nylon hex nuts. Orient the mounting plate so that it is horizontal on the table. Place the lower guide ring on top of the end of the mounting plate so that the two holes in the guide ring are aligned with the two holes on the edge of the mounting plate. The flat edge of the mounting plate should be flush with the mounting plate.  
+
+Holding the lower guide ring in place on the mounting plate, screw in the pan head screws through the bottom of the mounting plate so that the threads of the screws are exposed above the edge of the lower guide ring. Once the screws have been inserted, screw the nylon hex nuts onto the ends of the pan head screw threads.  
+
+Next, attach the battery holder and retaining block to the mounting plate: 
+
+Take the mounting plate with the lower guide ring attached, 4 of the 4-40 3/8" Flat Head Screws, 4 of the 4-40 x 7/16" pan head screws, 8 of the 4-40 nylon insert lock nuts, and the retaining block. Place the battery holder on top of the mounting plate so that the end with the spring is oriented toward the lower guide ring, the 4 holes in the bottom of the battery holder are aligned with the 4 holes in the mounting plate, and the positively labeled end of the battery holder is oriented horizontally toward the other end of the mounting plate. If the holes are not in the bottom of the mounting plate or battery pack the holes might need to be manually drilled in. To do this, use a drill bit matching the 4-40 flat head screws and 4-40 pan head screws. 
+
+Holding the battery holder in place on the mounting plate, insert the 4 flat head screws into the top of the battery holder so that the screw head is flush to the bottom of the battery holder. The screw threads should be exposed under the mounting plate. Take 4 of the insert lock nuts and screw them onto the exposed threads, securing the battery holder into place.  
+
+Then, take the retaining block and align it under the 4 holes in the center of the portion of the mounting plate that is still exposed. Holding the retaining block in place under the mounting plate, screw the pan head screws into the top of the mounting plate so that the screw heads are flush to the mounting plate and the threads are exposed under the retaining block. Once the screws are in place, screw the insert lock nuts onto the ends of the thread to secure the retaining block to the bottom of the mounting plate.  
+
+<img width="300" height="500" alt="Side view of assembled mounting plate" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/9540116d-8452-4856-8c79-7614e67dc336"> 
+
+_Side View of Mounting Plate_ 
+
+<img width="300" height="500" alt="Top view of assembled mounting plate" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/8bd2e17b-cca8-4704-8077-cd769221ac74"> 
+
+_Top View of Mounting Plate_
+
+Finally, secure the carrier board to the assembled mounting plate:
+
+Take the M2.5 x 5mm Nylon Hex Standoff (3), the remaining 4-40 Nylon Hex Nuts, the 4-40 x 3/16" pan head screws, and the assembled PCB stack. Take the nylon hex standoffs and insert them into the 3 remaining empty holes in the uncovered end of the mounting plate. The wider end of the standoffs should be flush to the top of the mounting plate with the skinner end exposed below. Once the standoffs have been put into place, screw the 4-40 nylon hex nuts onto the skinny end of the standoffs, securing the standoffs to the mounting plate.  
+
+Then, align the holes in the end of the PCB stack near the OLA board and the one in the middle of the PCB stack with the holes in the top of the standoffs. The PCB stack will be installed next to the battery holder.  Take the pan head screws and screw them through the PCB stack into the standoffs so that the screw heads are flush with the carrier board. The PCB stack should now be secured to the mounting plate.  
+
+<img width="300" height="500" alt="Fully Assembled Mounting Plate" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/78d4f499-5ff7-4b30-8498-8b65e5a3327c"> 
+
+_Fully Assembled Mounting Plate_ 
+
+
+Note: images in this section have been compressed and are not true to size. 
+
+## PVC Housing
+* Starting with the top part of the pressure logger, clean the following pieces with a degreaser:
+    * 2” PVC Cap (2)
+    * Inline Tee Adapter 2" Socket x 2 NPT
+    * Note: once items have been cleaned, do not push in the end caps as they will become stuck in the adapter
+* Construct the PVC Cap with the vent and plug: 
+    * Drill a 10.2mm through hole in the PVC cap
+    * Use the O-Lube to install the silicon rings on to the Blue Robotics Vent and Plug, now use the 2 ton epoxy glue to glue the vent on top of the PVC cap.
+
+
+
+      
+<img width="300" alt="Vent and plug orientation on PVC cap" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/87c4847a-30e9-4418-9dd2-137983b93ad8">
+
+_Vent and Plug orientation on PVC Cap_
+
+* Attach both 2" PVC Caps to the Inline Tee 2" Adapter Socket x 2 NPT
+    * Note: when attaching any of the PVC parts together, use the PVC primer first followed by the PVC cement around whichever regions of each PVC part will be touching each other. 
+    * Gently insert a PVC cap into the adapter to determine which end is less tight around the end cap
+    * Attach the PVC cap with the vent and plug into the end of the adapter that is tighter by pushing the end cap in while twisting slightly. The top of the end cap should be flush with the edge of the adapter.
+    * Attach the PVC cap without the vent and plug to the less tight end of the adapter.
+
+<img width="300" alt="Inline Tee Adapter with PVC Caps" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/9a9d731b-a89a-46d4-987c-b777f8142127">
+
+_Inline Tee Adapter with PVC Caps_
+
+* Next, start construction on PVC for battery holder and carrier board by cleaning the following parts with a degreaser:
+    * 2" Schedule 40 Adapter Socket x 2 NPT Male
+    * 2" Schedule 40 PVC Pipe (cut to 9.5" using PVC cutter)
+* Also will need the stainless steel mounting ring, 3M Scotch-Weld Acrylic Adhesive, and a long Q-tip.
+* Take the 2" Schedule 40 Adapter Socket x 2 NPT Male and rest it so the pipe threads are facing downwards.
+* Using a long Q-tip, gently apply the 3M Acrylic Adhesive to the inner edge of the adapter socket.
+* Gently attach the stainless steel mounting ring to the inner edge of the adapter socket.
+
+<img width="300" alt="Mounting ring inside adapter socket" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/75e69921-81cc-46a7-b2d3-44261cad6d1c"> 
+
+_Mounting ring inside adapter socket_ 
+
+* Attach the adapter socket to the cut 2" Schedule 40 PVC Pipe with the threaded end of the adapter socket facing away from the PVC pipe
+
+<img width="300" alt="Adapter socket to PVC pipe" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/f1979040-277f-4fb8-81e2-30c6376c8b3d">
+
+_Adapter socket to PVC pipe_
+
+* Then, prepare for construction on PVC for the pressure logger:
+* Clean the following with degreaser:
+    * 3/4" Schedule 40 PVC Pipe (cut to 24")
+    * PVC Straight Reducer 2" Female to 3/4" Female
+
+* Prior to screwing the carrier board into the mounting ring, ensure all proper connector pins have been put into place.
+
+<img width="300" alt="Connector pins in place" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e83449e9-604e-459a-9349-0ac4270dae5f"> 
+
+* Before continuing PVC assembly, the connector from the pressure logger should have been threaded first through the PVC straight reducer 2" female to ¾" female and then the 24" Schedule 40 PVC pipe
+  
+* Using a 6-32 x 2 1/4" pan head screw, screw the pan head screw into the retaining block on the bottom of the mounting plate and through the stainless steel mounting ring.
+      
+<img width="300" alt="Orientation of carrier board in PVC and mounting plate location" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e6a37301-dd09-4d34-80d9-f34207d69e76">
+
+_Orientation of carrier board in PVC and retaining block hole_
+
+The hole in the grey block mounted beneath the carrier board shown in the photo above is where the 6-32 x 24 1/4" pan head screw should be screwed in. 
+
+Next, prepare to assemble to pressure sensor stack and attach to 3/4" Schedule 40 PVC Pipe
+
+See section [Pressure Sensor Assembly](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#pressure-sensor-assembly) before verifying that the following steps have been completed properly.
+
+* Ensure that the pressure sensor has been appropriately attached to the pressure sensor breakout PCB
+
+**Reminder:** the orientation of the wiring in the Microfit 4 pin is as follows:
+With the groove oriented upward, the grey wiring goes into the top left hole, the white in the top right hole, the red in the bottom left hole, and the black in the bottom right role. Always ensure the wiring is oriented in the correct way prior to potting the sensor. It is also critical to make sure the pressure sensor is reading accurate data before gluing into place.  
+
+* Place the sensor into the 3D printed pressure sensor housing, and use the 3M Scotch-Weld Acrylic Adhesive to position the pressure sensor in the housing
+* Place a small amount of the Chemplex 710 Silicon Compound between the pressure sensor and the sintered filter. Be careful not to put too much of the Chemplex compound or there could be static pressure on the sensor. This might lead to incorrect readings. If too much Chemplex is applied, take the wood end of the long cotton swabs and remove some of the excess Chemplex.
+* **Note: Do not touch the white gel in the sensor.**
+* Apply the sintered filter to the inside of the pressure sensor housing, leaving a small gap between the filter and the applied Chemplex.
+* Install the snap ring on top of the filter using the snap ring pliers.
+* Pot the pressure sensor and breakout PCB from the back side of the housing using the 2-TON Structural Epoxy.
+
+**Before proceeding, apply the induction interference fix (see above). Then pot the sensor housing into the housing itself. Also read section below on [12C Signal Crosstalk Fix](https://github.com/sunny-day-flooding-project/tutorials_v2/wiki/1.-Pressure-Logger-Construction#12c-signal-crosstalk-fix).**
+ 
+<img width="300" alt="Pressure sensor potting" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/8610b641-cfae-4433-98ce-a557b86ddabf"> 
+
+_Epoxy potting in back side of the pressure sensor housing_ 
+
+* Thread the wiring from the bottom of the pressure sensor breakout PCB through the clean 3/4" Schedule 40 PVC Pipe so the pressure sensor connector 4-pin microfit is hanging out of one end and the pressure sensor housing is outside the other end.
+* As stated above, the wiring should also be threaded through the PVC straight reducer 2" female to 3/4" female. Complete this step if you have not already done so. 
+* Using the 3M Scotch-Weld Acrylic Adhesive, glue the assembled pressure sensor stack to the end of 3/4" PVC pipe. 
+
+<img width="300" alt="Pressure sensor in housing and filter and snap ring orientation" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/8712e307-5c2a-455f-aa93-75fe116a2138"> 
+
+_Pressure sensor housing in PVC and orientation of filter and snap ring_ 
+
+Once the assembled pressure sensor stack has been glued into 3/4" Schedule 40 PVC, prepare to glue the 9.5" schedule 40 PVC to the inline tee adapter, and the 24" schedule 40 PVC to the 9.5" schedule 40 PVC. 
+
+* Ensure that the carrier board has been screwed into the retaining block and into the mounting ring within the 9.5" PVC, and gather the assembled inline tee adapter, PVC primer, and PVC cement. Using the primer, coat the outside of the PVC threading on the PVC with the carrier board inside as well as the inside of the inline adapter tee end without the PVC caps. After the primer has been applied, apply the cement in the same way the primer was applied.
+* Apply non-hardening thread sealant for plastics to the pipe threads to ensure a proper seal.
+* Push and slightly twist the 9.5" PVC into the inline adapter until both PVC parts are secured together.
+* Then, using a shop towel and degreaser, clean the PVC straight reducer 2" female to ¾" female.
+* Using the PVC primer and cement, glue the PVC straight reducer to the end of the 9.5" PVC segment.
+* After attaching the PVC straight reducer, use the primer and cement to attach the 24" Schedule 40 PVC to the other end of the PVC straight reducer.
+
+<img width="300" alt="PVC segment attachments" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/e5ac37b4-289e-4995-bce6-febcd71b6287"> 
+
+_PVC Housing Assembly_ 
+
+Once assembled, vacuum test the housings. See deployment notes at end of wiki. 
+
+All PVC elements should be connected into one singular pressure sensor housing and the unit should now be ready for deployment. 
+
+After the housings have been tested, assign them to a sensor housing and label accordingly. To do this, put an SD card into every OLA with the correct settings (see instructions below on setting up the OLA). At this point, also troubleshoot any electronics that have not passed previous testing. 
+
+### Testing the OLA Board
+
+Once the Mounting Plate and Battery Pack have been assembled, it is necessary to test the OLA board to ensure that it is working correctly. 
+The OLA must be tested before the PCB stack is sealed into the PVC. 
+
+First, put batteries into the battery carrier. Then, connect the sensor to the battery carrier by plugging the connector from the battery pack into the Pressure Carrier Board. 
+Next, plug in the USB-C and connect the OLA to an open terminal system. 
+
+* If the OLA powers on, double-check that the jumper on the OLA has been removed. If not, re-cut the jumper between MEAS on the OLA. 
+* If the OLA does not power on, you are good to continue on. 
+
+Plug the batteries properly into the battery carrier. Using PuTTY or another terminal system, change the fluid density and conversion factor within the sensor settings. If the sensor settings are not updated, the sensor will not measure anything. 
+
+## Pressure Sensor Assembly
+
+### Pressure Sensor Wiring 
+
+Gather the following items first: 
+
+* White wiring
+* Grey wiring 
+* Black wiring
+* Red wiring
+* Pressure sensor connector 4-pin microfit (1) 
+* Connector contacts (microfit) (4) 
+
+ 
+
+Taking each spool of wire, use the wire stripper to strip the ends of each wire. The amount of wire exposed should be just enough so that the first "wings" on the connector contacts are on the wiring and the second set is on the wire's Teflon. So, a very short length of wiring should be exposed.  
+
+Then, cut each wire off of the spool to a length of approximately 37". The length will vary to fit the length of the ¾" PVC pipe used for each individual sensor. Once each wire has been cut off the spool, prepare to crimp on the contacts. 
+
+* Using the connector crimper, crimp each wire end into the smaller size of the connector contacts. Once each wire end has a connector contact, insert the contacts into the connector 4-pin microfit. With the groove in the 4-pin microfit facing upward, insert the grey wire contact into the top left of the microfit, the white wire connector in the top right of the microfit, and red wire connector in the bottom left hole of the microfit, and the black wire connector in the bottom right corner hole of the microfit. 
+
+After the wiring has been inserted into a connector, take the ends of the red and black wires (the end with the exposed wiring) and insert them into the drill where the drill bit would normally go. The drill can then be used to twist the wiring together before being soldered to the pressure logger board. Note that the white and grey wires should remain untwisted.   
+
+* See the epoxy potting photo above for an example of correct wiring (note that the white and grey wires are not typically twisted). 
+
+### 12C Signal Crosstalk Fix
+
+* Gather the coaxial cable. 
+* Cut the grey and white wires with a couple of inches remaining and splice on the coaxial cable using the center conductor. Trim off the shield neatly.
+* At the other end of the coaxial cable, crimp on the sockets that go in the connector and leave those shields exposed for later access.  
+* Crimp Molex female adapters to the coaxial cable's shielding in order to solder it to the grounding wire. 
+
+<img width="300" alt="12C Signal Crosstalk Fix Step 1" src="https://github.com/user-attachments/assets/5d724411-0c18-48b8-b268-0705760e1e87"> 
+
+* Then, remove the old grey and white wires from the connector and insert the coaxial cable into the appropriate spots. Clip the ground wire so the two shields and the two clipped ends of the ground wire can be connected together. Place heat shrink on the wire before soldering and testing. 
+
+<img width="300" alt="12C Signal Crosstalk Fix Step 2" src="https://github.com/user-attachments/assets/b8c9d777-94e9-4879-b02e-930c8e666088">
+
+* Tidy up the connections using the heat shrink positioned on the wire before soldering and final testing.
+
+<img width="300" alt="12C Signal Crosstalk Fix Step 2" src="https://github.com/user-attachments/assets/8ab5fa48-5f56-47ae-8a40-12803fbb1464">
+
+_Applied 12C Signal Crosstalk Fix_
+
+### Pressure Sensor Soldering
+
+Gather the following items: 
+
+* Miniature Altimeter and Diving Module (pressure/temperature sensor). **The white center of the module should not be touched to avoid pressure discrepancies** 
+* Diode SCHOTTKY 15V 1A Powermite, which provides reverse polarity protection.
+* 0.1 uF ceramic capacitor, which is required and could be increased up to approximately 1uF 
+* RES SMD 2K OHM 1% 1/4W 0603 (2). Note: Pullup may vary due to clock speed and wire length, typically 1k to 10k
+
+Note: **The following procedure is the most difficult part of construction if not well practiced.**
+
+Prior to soldering these parts on the pressure sensor breakout PCB, the following preparations should be made:  
+
+* Clean boards before putting module on with brush in isopropyl alcohol bath. 
+* Tin all circuit board pads with small, flat solder. Line up pads with notches on pressure sensors. 
+
+General Notes on Soldering and Board Orientation:  
+
+* The cathode side of diode D2 on the pressure transducer board has a line. The line side goes toward the dot on the circuit board. 
+* Tack one pad pushing down from top with tweezers for pressure, then recheck alignment. 
+* The pads are fixed in place once solder wicks up into gaps. 
+* Check that adjacent pads haven't shorted, and still show high resistance using a voltmeter. Exception: back right two and front middle two holes are wired together, so there should be no resistance between these pads. Check the resistance with really pointy voltmeter probes.  
+* It may be easier to put solder on the end of the iron and then apply the solder to pads which may help with securing parts into place correctly.   
+
+ 
+Process for soldering on pressure sensor breakout PCB pieces:  
+
+1. Use Rosin core solder and rosin flux pen as needed to solder on the following pieces. 
+
+* Solder Diode Schottky 15V 1A Powermite to connection pad labeled D1. 
+* Solder .1uF Ceramic Capacitor to connection pad labeled C1.  
+* Solder 1 RES SMD 2K OHM 1% 1/4W 0603 to connection pad labeled R1 
+* Solder 1 RES SMD 2K OHM 1% 1/4W 0603 to connection pad labeled R2 
+* Solder Miniature Altimeter and Diving Module to connection pad labeled U1.  
+
+<img width="300" alt="Pressure Sensor Soldering" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/151ecf0d-1dd9-488f-bd7c-5df5c0a9a079"> 
+
+<img width="300" alt="Pressure Sensor Soldering continued" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/6a2b3ed8-b983-4081-988c-0f3d2fd33721">
+ 
+
+_Completed Pressure Sensor Soldering_ 
+
+
+2. Install wiring using PTFE, 22 or 24 AWG wire, stranded.  Select the wire length appropriate for the planned probe length.
+
+* The white wiring should be soldered into the position marked CLK.  
+* The gray wiring should be soldered into the position marked SDA.  
+* The black wiring should be soldered into the position marked G1.
+* The red wiring should be soldered into the position marked VCC1.  
+
+<img width="300" alt="Wiring Soldering" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/d85b9892-bd77-4f8a-8e07-9f70f72fa876"> 
+
+_Soldering wires into place_ 
+
+3. Clean the board with 100% Isopropyl alcohol and swabs.  Reminder: **Do not touch the white silicon gel on the pressure sensor**
+
+4. After cleaning, handle the board with gloves to minimize oil from hands.  
+
+5. Test the sensor to validate it is operational and provides reasonable data before you move on to the gluing operations.  
+
+6. Prep and clean plastic printed sensor housing using 100% Isopropyl alcohol and handle the housing with gloves after cleaning.  
+
+7. Clamp wires with a bench vise about 1" below the PCB so the pressure sensor is pointing straight up. Place the cleaned sensor housing over the PCB so the stainless rim on the pressure sensor sits centered in the housing hole. We recommend doing 2 sensor housing glue operations at a time since the glue dries fairly quickly.  
+
+8. Cut a wooden Q-tip on an angle to use as a pointed glue applicator.  
+
+9. Mix a small amount of 3M 8425 acrylic adhesive on a small piece of cardboard or other clean material.
+
+10. Lift the housing up and apply glue on top of the PCB and around the stainless sensor body. Carefully reseat the housing.  
+
+11. Using the sharp Q-tip, apply glue to the gap between the sensor and plastic housing. Be careful to not touch the silicon gel of the sensor. Work around the entire circumference of the sensor. Ideally, the glue will provide the water-tight seal at this point in the assembly process. 
+
+12. Allow the glue to dry for at least 1 hour.
+
+13. Remove the sensors from the clamp after about an hour. Turn the sensor face down and use the clamp to suspend the long wires so the sensor housing face is flat on the bench surface.  
+
+14. Use blue painter's tape to protect the sensor housing face and sides. Now glue and get on the sensor housing sides or down into the sensor cavity.  
+
+15. Mix the 2-ton epoxy and use a syringe or suction tube to suction glue into the applicator and the expel the glue into the rear cavity of the sensor housing. Fill the cavity up to about .2" of the back top. Move the wires around gently to reduce any air cavities. Let dry for the 24 hours.  
+
+16. Cut ¾" PVC to length. Clean up the edges with a deburring tool.   
+
+17. With gloves on, clean the tube with the degreaser and then 100% Isopropyl alcohol. The degreaser will also remove PVC writing which makes it look better. Make sure to clean the inside of the PVC tubing.  
+
+18. Remove the protective tape from the sensor housing after the glue has dried. Put a fresh piece of painter's tape over the face of the housing to protect the sensor face. 
+
+19. Perform a test fit of the sensor housing into the PVC tube. PVC tubes have enough variation to cause fitting issues. The sensor housing cannot be too loose or too tight. If too loose there may be gaps in the glue layer causing leaks. If too tight, the glue will be wiped off on insertion causing gaps and leaks. Preferably the outer diameter of the sensor housing should be between .01"- .02" smaller than the inside diameter of the PVC pipe. 
+
+20. Perform another sensor test and then feed the wires down the PVC pipe. Apply glue to the sensor housing into the PVC tube with the 3M DP8425 Adhesive. Apply a thin coat of the glue around the sensor housing and under the sensor flange as well as on the inside of the ¾" PVC pipe (after the wire is put in the pipe so glue does not get on the connector). Insert the sensor housing inot hte PVC. Glue should fill any void between the sensor housing flange and the cut edge of the PVC. Clean off any excess.  
+
+21. Make sure to completely coat. Allow the glue to dry for 1-2 hours.  
+
+22.  Test and ready for assembly with the deployment housing electronics. 
+
+## Final Pressure Logger Assembly
+
+### Ensuring PVC is fully waterproofed
+
+Attach one end of a vacuum to the end of the PVC cap with the vent plug in it. Use the vacuum to remove 10 psi from the pressure transducer. 
+Leave the pressure transducer for 10 minutes, and then check the pressure reading again. 
+* If the pressure has remained steady with the -10 psi reading, the pressure transducer is properly sealed and air-tight. 
+
+To ensure the PVC is waterproof, dip the pressure transducer into a bucket of water and push air through using the vacuum pump. No air bubbles should be visible. Also, check for water drips on the inside of the casing. 
+
+
+The final step prior to deployment should be to calibrate the sensors and assign them a pressure transducer number and record their offset values. Please see section on calibration under pressure logger setup. 
+
+## Testing Steps 
+
+### Testing Check 1 
+The first testing check is to check the recognition of the sensor itself. This should be done after the sensor is potted into the sensor housing. This test is completed using a completed sensor with a PCB that is known to be working, with an OLA and Bluetooth board attached. 
+* First, take an unknown sensor and plug it into the computer. 
+* Go under menu 6 in the terminal, and check to see that option 1 is registering MS5803 (the pressure sensor). 
+* If this option is shown, the PCB is recognized. 
+
+The next check is to see if there are reasonable pressure values being recorded. 
+* These should also be visible under menu 6, and should be in the low 1000s in mbar. 
+
+
+
+ ### Testing Check 2
+Once sealed, the pressure logger should be vacuum tested. 
+Attach one end of a vacuum to the end of the PVC cap with the vent plug in it. Use the vacuum to remove 10 psi from the pressure transducer. 
+Leave the pressure transducer for 10 minutes, and then check the pressure reading again. 
+* If the pressure has remained steady with the -10 psi reading, the pressure transducer is properly sealed and air-tight. 
+
+To ensure the PVC is waterproof, dip the pressure transducer into a bucket of water and push air through using the vacuum pump. No air bubbles should be visible. Also, check for water drips on the inside of the casing. 
+
+During this test, the whole sensor should be submerged. 
+
+   
+
