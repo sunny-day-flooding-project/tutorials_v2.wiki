@@ -451,19 +451,6 @@ All PVC elements should be connected into one singular pressure sensor housing a
 
 After the housings have been tested, assign them to a sensor housing and label accordingly. To do this, put an SD card into every OLA with the correct settings (see instructions below on setting up the OLA). At this point, also troubleshoot any electronics that have not passed previous testing. 
 
-### Testing the OLA Board
-
-Once the Mounting Plate and Battery Pack have been assembled, it is necessary to test the OLA board to ensure that it is working correctly. 
-The OLA must be tested before the PCB stack is sealed into the PVC. 
-
-First, put batteries into the battery carrier. Then, connect the sensor to the battery carrier by plugging the connector from the battery pack into the Pressure Carrier Board. 
-Next, plug in the USB-C and connect the OLA to an open terminal system. 
-
-* If the OLA powers on, double-check that the jumper on the OLA has been removed. If not, re-cut the jumper between MEAS on the OLA. 
-* If the OLA does not power on, you are good to continue on. 
-
-Plug the batteries properly into the battery carrier. Using PuTTY or another terminal system, change the fluid density and conversion factor within the sensor settings. If the sensor settings are not updated, the sensor will not measure anything. 
-
 ## Pressure Sensor Assembly
 
 ### Pressure Sensor Wiring 
@@ -616,6 +603,22 @@ To ensure the PVC is waterproof, dip the pressure transducer into a bucket of wa
 The final step prior to deployment should be to calibrate the sensors and assign them a pressure transducer number and record their offset values. Please see section on calibration under pressure logger setup. 
 
 ## Testing Steps 
+
+### Testing the OLA Board
+
+Once the Mounting Plate and Battery Pack have been assembled, it is necessary to test the OLA board to ensure that it is working correctly. 
+The OLA must be tested before the PCB stack is sealed into the PVC. 
+
+* Ensure that the correct software is installed prior to testing the OLA. 
+https://ncsucoastal.slack.com/files/U0APWQEEXCL/F0B6YNPNGMT/openlog-ms5803-v2.5_negvalfix_inbufflush.bin
+
+First, put batteries into the battery carrier. Then, connect the sensor to the battery carrier by plugging the connector from the battery pack into the Pressure Carrier Board. 
+Next, plug in the USB-C and connect the OLA to a laptop. 
+
+* If the OLA powers on, double-check that the jumper on the OLA has been removed. If not, re-cut the jumper between MEAS on the OLA. 
+* If the OLA does not power on, you are good to continue on. 
+
+Plug the batteries properly into the battery carrier. Using PuTTY or another terminal system, change the fluid density and conversion factor within the sensor settings. If the sensor settings are not updated, the sensor will not measure anything. 
 
 ### Testing Check 1 
 The first testing check is to check the recognition of the sensor itself. This should be done after the sensor is potted into the sensor housing. This test is completed using a completed sensor with a PCB that is known to be working, with an OLA and Bluetooth board attached. 
