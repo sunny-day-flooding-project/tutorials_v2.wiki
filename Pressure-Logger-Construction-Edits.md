@@ -174,15 +174,16 @@ Flip the board back over.
 
 Take two of the female headers for the Artemis and Bluefruit Modules.  
 
-Take one of the female headers, and place the pins in the 8 vertical holes under the U1 labeling and then place the other socket in the 8 vertical pin holes under the U2 labeling. The black segment of the socket should be exposed above the top of the PCB and the sharp end of the pins should be exposed on the bottom side of the PCB. 
+Take one of the female connectors and place the pins in the 8 vertical holes under the U1 labeling and then place the other connector in the 8 vertical pin holes under the U2 labeling. The black segment of the socket should be exposed above the top of the PCB and the sharp end of the pins should be exposed on the bottom side of the PCB. 
  
-Once all female headers are pushed into place, flip the board over and solder each socket into the board.  
+Once both of the female connectors are pushed into place, flip the board over and solder each connector into the board.  
     
 * Note: When soldering the vertical pins into place, each connection should form a volcano-shaped dome on the connection pad with the bottom widening toward the base of the pad. The pad should be completely covered by the solder.  
 
-<img width="300" alt="Sockets for OLA and BLE Board soldering" src="https://github.com/sunny-day-flooding-project/tutorials_v2/assets/133719453/aa854be2-3dce-4866-964e-d6252ac0b302"> 
+<img width= "300" src="https://drive.google.com/uc?export=view&id=1C1LR5YIEmuNiQEhKHB4-DWeiyt2eWuaP">
 
-_Orientation of sockets through bottom of PCB_ 
+
+_Orientation of female headers from the top of the PCB_ 
 
 Once the socket pins have been soldered into place, take a pair of pliers and remove the excess length from each pin so that the PCB can be flush with the tabletop. When removing the excess length off each pin, snip the pins into a shop towel to prevent injury and losing the pins.  
 
