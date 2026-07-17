@@ -446,8 +446,9 @@ Once the assembled pressure sensor stack has been glued into 3/4" Schedule 40 PV
 
 _PVC Housing Assembly_ 
 
-*Once assembled, ensure that the seals created are air/watertight by applying marine epoxy to each seal. 
-*Now that marine epoxy has been applied, vacuum test the housings. See deployment notes at end of wiki. 
+* Once assembled, ensure that the seals created are air/watertight by applying marine epoxy to each seal. 
+
+* Now that marine epoxy has been applied, vacuum test the housings. See deployment notes at end of wiki. 
 
 All PVC elements should be connected into one singular pressure sensor housing and the unit should now be ready for deployment. 
 
